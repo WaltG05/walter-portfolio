@@ -1,5 +1,4 @@
 import { Button } from "@/components/Button";
-import { ButtonOut } from "@/components/Button-Out";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -48,6 +47,8 @@ export const Navbar = () => {
         <button
           className="md:hidden p-2 text-foreground cursor-pointer"
           onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+          aria-label="Menú de navegación"
+          aria-expanded={isMobileMenuOpen}
         >
           {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -62,6 +63,7 @@ export const Navbar = () => {
                 href={link.href}
                 key={index}
                 className="text-lg text-muted-foreground hover:text-foreground py-2"
+                onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
               </a>
@@ -71,6 +73,7 @@ export const Navbar = () => {
               <a
                 href="#contact"
                 className="flex items-center gap-2 font-semibold"
+                onClick={() => setIsMobileMenuOpen(false)}
               >
                 Contactarme
               </a>

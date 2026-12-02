@@ -16,7 +16,7 @@ import {
   SiInertia,
   SiK6,
 } from "react-icons/si";
-import { Layers, TestTube2, Gauge } from "lucide-react";
+import { TestTube2 } from "lucide-react";
 
 const categories = [
   {
