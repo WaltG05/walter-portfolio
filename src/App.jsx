@@ -2,8 +2,6 @@ import { Navbar } from "@/layout/Navbar";
 import { Hero } from "@/sections/Hero";
 import { About } from "@/sections/About";
 import { Projects } from "@/sections/Projects";
-import { Design } from "@/sections/Design";
-import { Experience } from "@/sections/Experience";
 import { Contact } from "@/sections/Contact";
 import { TechStack } from "@/sections/Tech-Stack";
 import { Footer } from "@/sections/Footer";
@@ -28,15 +26,12 @@ function App() {
           />
         ))}
       </div>
-
       <Navbar />
       <main>
         <Hero />
         <TechStack />
         <About />
         <Projects />
-        {/* <Design /> */}
-        {/* <Experience /> */}
         <Contact />
         <Footer />
       </main>

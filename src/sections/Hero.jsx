@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import { ButtonOut } from "@/components/Button-Out";
 import { ArrowRight, Download } from "lucide-react";
 import { FiGithub, FiLinkedin } from "react-icons/fi";
@@ -17,21 +16,6 @@ export const Hero = () => {
         <div className="absolute inset-0 bg-linear-to-b from-transparent via-background/50 to-background" />
       </div>
 
-      {/* Green Dots */}
-      {/* <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(30)].map((_, i) => (
-          <div
-            className="absolute w-1.5 h-1.5 rounded-full opacity-60"
-            style={{
-              backgroundColor: "#20b2a6",
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 90}%`,
-              animation: `slow-drift ${15 + Math.random() * 20}s ease-in-out infinite`,
-              animationDelay: `${Math.random() * 5}s`,
-            }}
-          />
-        ))}
-      </div> */}
 
       {/* Content  */}
       {/* <div className="container mx-auto px-20 pt-55 pb-20 relative z-10"> */}
