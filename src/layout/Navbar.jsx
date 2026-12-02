@@ -63,6 +63,7 @@ export const Navbar = () => {
                 href={link.href}
                 key={index}
                 className="text-lg text-muted-foreground hover:text-foreground py-2"
+                onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
               </a>
@@ -72,6 +73,7 @@ export const Navbar = () => {
               <a
                 href="#contact"
                 className="flex items-center gap-2 font-semibold"
+                onClick={() => setIsMobileMenuOpen(false)}
               >
                 Contactarme
               </a>

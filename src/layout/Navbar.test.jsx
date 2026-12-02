@@ -30,4 +30,19 @@ describe('Navbar', () => {
         expect(boton).toHaveAttribute('aria-expanded', 'false')
         expect(screen.getAllByRole('link', { name: 'Sobre Mí' })).toHaveLength(1)
     })
+
+
+    test('el menú móvil se cierra al tocar un enlace', async() => {
+        const usuario = userEvent.setup()
+        render(<Navbar />)
+
+        const boton = screen.getByRole('button', { name: /menú de navegación/i })
+
+        await usuario.click(boton)
+        const [, enlaceMovil] = screen.getAllByRole('link', { name: 'Proyectos' })
+        await usuario.click(enlaceMovil)
+
+        expect(boton).toHaveAttribute('aria-expanded', 'false')
+        expect(screen.getAllByRole('link', { name: 'Proyectos' })).toHaveLength(1)
+    })
 })
